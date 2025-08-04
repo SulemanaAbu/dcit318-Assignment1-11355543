@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCIT318-ASSIGNMENTS", "DCIT318-ASSIGNMENTS.csproj", "{3B814D57-94CB-4D10-8D3B-D5B7768879A1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dcit318-Assignment1-11355543", "dcit318-Assignment1-11355543.csproj", "{3B814D57-94CB-4D10-8D3B-D5B7768879A1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
