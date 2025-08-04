@@ -9,6 +9,7 @@ class Program
             Console.WriteLine("\nChoose an application:");
             Console.WriteLine("1. Grade Calculator");
             Console.WriteLine("2. Ticket Price Calculator");
+            Console.WriteLine("3. Triangle Type Identifier");
             Console.WriteLine("4. Exit");
             Console.Write("Enter choice (1-4): ");
 
@@ -21,6 +22,9 @@ class Program
                     break;
                 case "2":
                     TicketPriceCalculator();
+                    break;
+                case "3":
+                    TriangleTypeIdentifier();
                     break;
                 case "4":
                     return;
@@ -66,5 +70,27 @@ class Program
         {
             Console.WriteLine("Invalid input. Please enter a valid age.");
         }
+    }
+    static void TriangleTypeIdentifier()
+    {
+        Console.Write("Enter side A: ");
+        double a = Convert.ToDouble(Console.ReadLine());
+        Console.Write("Enter side B: ");
+        double b = Convert.ToDouble(Console.ReadLine());
+        Console.Write("Enter side C: ");
+        double c = Convert.ToDouble(Console.ReadLine());
+
+        if (a <= 0 || b <= 0 || c <= 0 || (a + b <= c) || (a + c <= b) || (b + c <= a))
+        {
+            Console.WriteLine("Invalid triangle.");
+            return;
+        }
+
+        if (a == b && b == c)
+            Console.WriteLine("Triangle Type: Equilateral");
+        else if (a == b || a == c || b == c)
+            Console.WriteLine("Triangle Type: Isosceles");
+        else
+            Console.WriteLine("Triangle Type: Scalene");
     }
 }
