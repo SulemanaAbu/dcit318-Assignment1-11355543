@@ -53,7 +53,7 @@ class Program
         }
         else
         {
-            Console.WriteLine("Invalid input. Please enter a number between 0 and 100.");
+            Console.WriteLine("Invalid input. Enter a number between 0 and 100.");
         }
     }
     static void TicketPriceCalculator()
