@@ -8,6 +8,7 @@ class Program
         {
             Console.WriteLine("\nChoose an application:");
             Console.WriteLine("1. Grade Calculator");
+            Console.WriteLine("2. Ticket Price Calculator");
             Console.WriteLine("4. Exit");
             Console.Write("Enter choice (1-4): ");
 
@@ -17,6 +18,9 @@ class Program
             {
                 case "1":
                     GradeCalculator();
+                    break;
+                case "2":
+                    TicketPriceCalculator();
                     break;
                 case "4":
                     return;
@@ -46,6 +50,21 @@ class Program
         else
         {
             Console.WriteLine("Invalid input. Please enter a number between 0 and 100.");
+        }
+    }
+    static void TicketPriceCalculator()
+    {
+        Console.Write("Enter your age: ");
+        if (int.TryParse(Console.ReadLine(), out int age) && age > 0)
+        {
+            if (age <= 12 || age >= 65)
+                Console.WriteLine("Ticket Price: GHC7");
+            else
+                Console.WriteLine("Ticket Price: GHC10");
+        }
+        else
+        {
+            Console.WriteLine("Invalid input. Please enter a valid age.");
         }
     }
 }
